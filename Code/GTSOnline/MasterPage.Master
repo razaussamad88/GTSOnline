@@ -1,0 +1,76 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="MasterPage.master.cs"
+    Inherits="GTSOnline.MasterPage" %>
+
+<%@ Register Assembly="AjaxControlToolkit" Namespace="AjaxControlToolkit" TagPrefix="asp" %>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <link href="CSS/Style.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript">
+        function EndRequestHandler(sender, args) {
+            //if UpdatePanel error occurs
+            if (args.get_error() != undefined) {
+                var sError = args.get_error().message;
+                sError = sError.replace("Sys.WebForms.PageRequestManagerServerErrorException: ", "");
+                //Show your custom popup
+                alert(sError);
+            }
+        }
+    </script>
+    <asp:ContentPlaceHolder ID="cphHead" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <div id="divBodyContainer">
+        <div id="divHeader">
+            <div class="upperHeader">
+                <div>
+                    <h1>
+                        GTS Online</h1>
+                    <div class="title-name">
+                        Global Travel System</div>
+                </div>
+                <ul>
+                    <li><a href="home.aspx">Home</a></li><li><a href="about.aspx">About</a></li><li>|</li>
+                    <% if (Session["login"] == null)
+                       { %>
+                    <li><a href="login.aspx">Login</a> </li>
+                    <% }
+                       else
+                       {%>
+                    <li><a href="member.aspx">Member</a> </li>
+                    <li><a href="signout.aspx">SignOut</a> </li>
+                    <% } %>
+                </ul>
+            </div>
+            <ul class="lowerHeader">
+                <li><a href="booking.aspx">Booking</a></li>
+                <li><a href="bookingManager.aspx">Booking Manager</a></li>
+                <li><a href="underConstruction.aspx">Flight Inquiry</a></li>
+                <li><a href="underConstruction.aspx">Special Offers</a></li>
+            </ul>
+        </div>
+        <div id="divMain">
+            <div>
+                <form id="frmMaster" runat="server">
+                <asp:ScriptManager ID="smMaster" runat="server" 
+                    onasyncpostbackerror="smMaster_AsyncPostBackError">
+                </asp:ScriptManager>
+                <asp:ContentPlaceHolder ID="cphBody" runat="server">
+                </asp:ContentPlaceHolder>
+                </form>
+                <%-- Add EndRequestHandler --%>
+                <script type="text/javascript">
+                    Sys.WebForms.PageRequestManager.getInstance().add_endRequest(EndRequestHandler);
+                </script>
+            </div>
+            <div style="clear: both">
+            </div>
+        </div>
+        <div id="divFooter">
+            <span>Copyright &copy; 2011. All Right Reserved.</span>
+        </div>
+    </div>
+    </form>
+</body>
+</html>

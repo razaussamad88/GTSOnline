@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="ServiceContractGTSOnline" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" targetNamespace="ServiceContractGTSOnline" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="ServiceContractGTSOnline/Imports">
+      <xsd:import schemaLocation="http://localhost/GTSOnline/DataService.svc?xsd=xsd0" namespace="ServiceContractGTSOnline" />
+      <xsd:import schemaLocation="http://localhost/GTSOnline/DataService.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost/GTSOnline/DataService.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/GTSOnline.BusinessObject" />
+      <xsd:import schemaLocation="http://localhost/GTSOnline/DataService.svc?xsd=xsd3" namespace="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <xsd:import schemaLocation="http://localhost/GTSOnline/DataService.svc?xsd=xsd4" namespace="http://schemas.datacontract.org/2004/07/System.Data" />
+      <xsd:import schemaLocation="http://localhost/GTSOnline/DataService.svc?xsd=xsd5" namespace="http://schemas.datacontract.org/2004/07/System.Web.UI.WebControls" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IDataService_IsValidLogin_InputMessage">
+    <wsdl:part name="parameters" element="tns:IsValidLogin" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_IsValidLogin_OutputMessage">
+    <wsdl:part name="parameters" element="tns:IsValidLoginResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_SaveMember_InputMessage">
+    <wsdl:part name="parameters" element="tns:SaveMember" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_SaveMember_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SaveMemberResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_SetLastLogin_InputMessage">
+    <wsdl:part name="parameters" element="tns:SetLastLogin" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_SetLastLogin_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SetLastLoginResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_EndSession_InputMessage">
+    <wsdl:part name="parameters" element="tns:EndSession" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_GetMemberData_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetMemberData" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_GetMemberData_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetMemberDataResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_GetMemberByLogin_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetMemberByLogin" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_GetMemberByLogin_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetMemberByLoginResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_GetMemberTable_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetMemberTable" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_GetMemberTable_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetMemberTableResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_GetMemberView_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetMemberView" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_GetMemberView_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetMemberViewResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_MakeTicket_InputMessage">
+    <wsdl:part name="parameters" element="tns:MakeTicket" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_MakeTicket_OutputMessage">
+    <wsdl:part name="parameters" element="tns:MakeTicketResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_GetBooking_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetBooking" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_GetBooking_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetBookingResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_GetTicketList_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTicketList" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_GetTicketList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTicketListResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_CancelTicket_InputMessage">
+    <wsdl:part name="parameters" element="tns:CancelTicket" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_CancelTicket_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CancelTicketResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_CancelBooking_InputMessage">
+    <wsdl:part name="parameters" element="tns:CancelBooking" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_CancelBooking_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CancelBookingResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_GetFare_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetFare" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_GetFare_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetFareResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_GetTotal_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTotal" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_GetTotal_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTotalResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_GetEnumerationValues_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetEnumerationValues" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_GetEnumerationValues_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetEnumerationValuesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_GetEnumerationValueById_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetEnumerationValueById" />
+  </wsdl:message>
+  <wsdl:message name="IDataService_GetEnumerationValueById_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetEnumerationValueByIdResponse" />
+  </wsdl:message>
+  <wsdl:portType msc:usingSession="true" name="IDataService">
+    <wsdl:operation msc:isInitiating="true" msc:isTerminating="false" name="IsValidLogin">
+      <wsdl:input wsaw:Action="ServiceContractGTSOnline/IDataService/IsValidLogin" message="tns:IDataService_IsValidLogin_InputMessage" />
+      <wsdl:output wsaw:Action="ServiceContractGTSOnline/IDataService/IsValidLoginResponse" message="tns:IDataService_IsValidLogin_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation msc:isInitiating="true" msc:isTerminating="false" name="SaveMember">
+      <wsdl:input wsaw:Action="ServiceContractGTSOnline/IDataService/SaveMember" message="tns:IDataService_SaveMember_InputMessage" />
+      <wsdl:output wsaw:Action="ServiceContractGTSOnline/IDataService/SaveMemberResponse" message="tns:IDataService_SaveMember_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation msc:isInitiating="true" msc:isTerminating="false" name="SetLastLogin">
+      <wsdl:input wsaw:Action="ServiceContractGTSOnline/IDataService/SetLastLogin" message="tns:IDataService_SetLastLogin_InputMessage" />
+      <wsdl:output wsaw:Action="ServiceContractGTSOnline/IDataService/SetLastLoginResponse" message="tns:IDataService_SetLastLogin_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation msc:isInitiating="true" msc:isTerminating="true" name="EndSession">
+      <wsdl:input wsaw:Action="ServiceContractGTSOnline/IDataService/EndSession" message="tns:IDataService_EndSession_InputMessage" />
+    </wsdl:operation>
+    <wsdl:operation msc:isInitiating="true" msc:isTerminating="false" name="GetMemberData">
+      <wsdl:input wsaw:Action="ServiceContractGTSOnline/IDataService/GetMemberData" message="tns:IDataService_GetMemberData_InputMessage" />
+      <wsdl:output wsaw:Action="ServiceContractGTSOnline/IDataService/GetMemberDataResponse" message="tns:IDataService_GetMemberData_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation msc:isInitiating="true" msc:isTerminating="false" name="GetMemberByLogin">
+      <wsdl:input wsaw:Action="ServiceContractGTSOnline/IDataService/GetMemberByLogin" message="tns:IDataService_GetMemberByLogin_InputMessage" />
+      <wsdl:output wsaw:Action="ServiceContractGTSOnline/IDataService/GetMemberByLoginResponse" message="tns:IDataService_GetMemberByLogin_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation msc:isInitiating="true" msc:isTerminating="false" name="GetMemberTable">
+      <wsdl:input wsaw:Action="ServiceContractGTSOnline/IDataService/GetMemberTable" message="tns:IDataService_GetMemberTable_InputMessage" />
+      <wsdl:output wsaw:Action="ServiceContractGTSOnline/IDataService/GetMemberTableResponse" message="tns:IDataService_GetMemberTable_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation msc:isInitiating="true" msc:isTerminating="false" name="GetMemberView">
+      <wsdl:input wsaw:Action="ServiceContractGTSOnline/IDataService/GetMemberView" message="tns:IDataService_GetMemberView_InputMessage" />
+      <wsdl:output wsaw:Action="ServiceContractGTSOnline/IDataService/GetMemberViewResponse" message="tns:IDataService_GetMemberView_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation msc:isInitiating="true" msc:isTerminating="false" name="MakeTicket">
+      <wsdl:input wsaw:Action="ServiceContractGTSOnline/IDataService/MakeTicket" message="tns:IDataService_MakeTicket_InputMessage" />
+      <wsdl:output wsaw:Action="ServiceContractGTSOnline/IDataService/MakeTicketResponse" message="tns:IDataService_MakeTicket_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation msc:isInitiating="true" msc:isTerminating="false" name="GetBooking">
+      <wsdl:input wsaw:Action="ServiceContractGTSOnline/IDataService/GetBooking" message="tns:IDataService_GetBooking_InputMessage" />
+      <wsdl:output wsaw:Action="ServiceContractGTSOnline/IDataService/GetBookingResponse" message="tns:IDataService_GetBooking_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation msc:isInitiating="true" msc:isTerminating="false" name="GetTicketList">
+      <wsdl:input wsaw:Action="ServiceContractGTSOnline/IDataService/GetTicketList" message="tns:IDataService_GetTicketList_InputMessage" />
+      <wsdl:output wsaw:Action="ServiceContractGTSOnline/IDataService/GetTicketListResponse" message="tns:IDataService_GetTicketList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation msc:isInitiating="true" msc:isTerminating="false" name="CancelTicket">
+      <wsdl:input wsaw:Action="ServiceContractGTSOnline/IDataService/CancelTicket" message="tns:IDataService_CancelTicket_InputMessage" />
+      <wsdl:output wsaw:Action="ServiceContractGTSOnline/IDataService/CancelTicketResponse" message="tns:IDataService_CancelTicket_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation msc:isInitiating="true" msc:isTerminating="false" name="CancelBooking">
+      <wsdl:input wsaw:Action="ServiceContractGTSOnline/IDataService/CancelBooking" message="tns:IDataService_CancelBooking_InputMessage" />
+      <wsdl:output wsaw:Action="ServiceContractGTSOnline/IDataService/CancelBookingResponse" message="tns:IDataService_CancelBooking_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation msc:isInitiating="true" msc:isTerminating="false" name="GetFare">
+      <wsdl:input wsaw:Action="ServiceContractGTSOnline/IDataService/GetFare" message="tns:IDataService_GetFare_InputMessage" />
+      <wsdl:output wsaw:Action="ServiceContractGTSOnline/IDataService/GetFareResponse" message="tns:IDataService_GetFare_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation msc:isInitiating="true" msc:isTerminating="false" name="GetTotal">
+      <wsdl:input wsaw:Action="ServiceContractGTSOnline/IDataService/GetTotal" message="tns:IDataService_GetTotal_InputMessage" />
+      <wsdl:output wsaw:Action="ServiceContractGTSOnline/IDataService/GetTotalResponse" message="tns:IDataService_GetTotal_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation msc:isInitiating="true" msc:isTerminating="false" name="GetEnumerationValues">
+      <wsdl:input wsaw:Action="ServiceContractGTSOnline/IDataService/GetEnumerationValues" message="tns:IDataService_GetEnumerationValues_InputMessage" />
+      <wsdl:output wsaw:Action="ServiceContractGTSOnline/IDataService/GetEnumerationValuesResponse" message="tns:IDataService_GetEnumerationValues_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation msc:isInitiating="true" msc:isTerminating="false" name="GetEnumerationValueById">
+      <wsdl:input wsaw:Action="ServiceContractGTSOnline/IDataService/GetEnumerationValueById" message="tns:IDataService_GetEnumerationValueById_InputMessage" />
+      <wsdl:output wsaw:Action="ServiceContractGTSOnline/IDataService/GetEnumerationValueByIdResponse" message="tns:IDataService_GetEnumerationValueById_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+</wsdl:definitions>

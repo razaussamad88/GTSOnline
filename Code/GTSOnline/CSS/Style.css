@@ -1,0 +1,444 @@
+﻿/* Generic CSS */
+body {
+font:normal 9pt "Trebuchet MS";
+margin:0;
+padding:0;
+background:url(../image/body_bg.png) repeat-x scroll 0 69px;
+}
+
+h1 {
+margin:0;
+font-family:"Trebuchet MS";
+padding:12px 5ex 0 0;
+color:#496E93;
+text-shadow:0 -1px 2px #333;
+letter-spacing:1px;
+}
+
+h3 {
+border-bottom:1px solid #92accd;
+color:#92accd;
+text-align:right;
+}
+
+a {
+outline:none;
+}
+
+input[type=text],input[type=password] {
+font:normal 9pt "Trebuchet MS";
+border:1px solid #D0D0D0;
+color:#666;
+height:14px;
+font:normal 8pt arial;
+width:85px;
+}
+
+input[type=text].full-text,input[type=password].full-text {
+width:160px!important;
+}
+
+input[type=text].email {
+width:110px!important;
+}
+
+input[type=button],input[type=submit] {
+border:1px solid #909090!important;
+font:normal 8pt arial!important;
+height:20px!important;
+color:#333!important;
+background:#D3d3d3!important;
+border-radius:3px!important;
+cursor:default;
+}
+
+input[type=button]:hover,input[type=submit]:hover {
+cursor:pointer;
+background:#C0C0C0!important;
+color:#fff!important;
+}
+
+select {
+border:1px solid #D0D0D0;
+color:#666;
+font:normal 9pt Arial;
+margin:0;
+width:85px;
+}
+
+fieldset legend {
+font:bold 9pt tahoma;
+padding:0 6px;
+color:#8799AF;
+}
+
+fieldset {
+border:1px solid #DFD0DF;
+color:#666;
+}
+
+.right {
+float:right;
+}
+
+.error {
+color:red;
+font:normal 7pt arial;
+}
+
+.required {
+color:red;
+font:normal 8pt arial;
+}
+
+.error-float {
+color:red;
+font:normal 7pt arial;
+float:left;
+}
+
+.required-float {
+color:red;
+font:normal 8pt arial;
+float:left;
+}
+
+.multi-message {
+position:absolute;
+z-index:10;
+}
+
+.gridview-font td {
+font-size:8pt!important;
+}
+
+.gridview-font {
+border-collapse:separate!important;
+}
+
+.gridview-emptydata {
+display:block;
+background:#EAEAEA;
+margin:-4px;
+padding:6px;
+}
+
+/* Container CSS */
+.title-name {
+float:left;
+font:bold 10px arial;
+letter-spacing:1px;
+color:#66758C;
+background:#D0D6E0;
+padding:2px 5px;
+border-radius:5px;
+text-align:center;
+}
+
+#divMain {
+border-bottom:1px solid #D0D0D0;
+min-height:460px;
+padding-bottom:20px;
+}
+
+#divMain h2 {
+padding:6px 0 6px 10px;
+background:#92ACCE;
+color:#2A4668;
+border-radius:10px 10px 0 0;
+}
+
+.upperHeader ul {
+list-style:none;
+text-align:right;
+margin:0;
+padding:0;
+}
+
+.upperHeader ul li {
+display:inline-block;
+padding:0 4px;
+color:#898989;
+}
+
+.upperHeader ul li a {
+padding:0;
+text-decoration:none;
+color:#898989;
+}
+
+.upperHeader ul li a:hover {
+padding-bottom:4px;
+text-decoration:underline;
+color:#606060;
+}
+
+ul.lowerHeader {
+list-style:none;
+background:#4F4F4F;
+padding:8px 11px;
+margin:10px 0 30px;
+}
+
+ul.lowerHeader li {
+display:inline-block;
+padding:0 20px 0 0;
+font:bold 10pt arial;
+}
+
+ul.lowerHeader li a {
+color:#c4b060;
+text-decoration:none;
+}
+
+ul.lowerHeader li a:hover {
+color:white;
+}
+
+#divBodyContainer {
+width:900px;
+margin:0 auto;
+}
+
+#divFooter {
+text-align:right;
+color:#898989;
+padding-top:3ex;
+}
+
+/* Login CSS */
+#divLogin {
+width:260px;
+margin:0 auto;
+}
+
+#divLogin a.membership-link {
+float:right;
+color:#5E7CA0;
+text-decoration:none;
+}
+
+#divLogin a.membership-link:hover {
+text-decoration:underline;
+}
+
+.TableLogin {
+height:113px;
+width:260px;
+margin-top:20ex;
+font:normal 9pt "Trebuchet MS";
+}
+
+.TableLogin tr {
+height:30px;
+}
+
+.TableLogin tr td:first-child {
+width:80px;
+font-weight:bold;
+}
+
+/* Booking CSS */
+.booking-info-table {
+margin-left:24px;
+margin-top:10px;
+}
+
+.booking-info-table>tbody>tr {
+height:26px;
+}
+
+.booking-info-table>tbody>tr>td {
+vertical-align:top;
+}
+
+input.generated-code,.generated-code {
+color:#4772A3;
+background:none;
+border:none;
+letter-spacing:2px;
+font:bold 8pt courier;
+}
+
+input.generated-date,.generated-date {
+font:bold 9pt courier;
+letter-spacing:-1px;
+color:#888;
+border:none;
+}
+
+#divBooking {
+width:350px;
+margin:0 auto;
+}
+
+#divBooking fieldset,#divMembership fieldset,#divTicketing fieldset {
+width:100%;
+margin-bottom:16px;
+}
+
+#divBooking input[type=submit],#divBooking input[type=button],#divMembership input[type=submit],#divMembership input[type=button],#divTicketing input[type=submit],#divTicketing input[type=button] {
+float:right;
+width:50px;
+}
+
+#divBooking input[type="submit"] {
+margin-right:10px;
+width:55px;
+}
+
+/* Membership CSS */
+#divMembership {
+width:330px;
+margin:0 auto;
+}
+
+.membership-info-table {
+margin-left:24px;
+margin-top:10px;
+}
+
+.membership-info-table td:first-child {
+vertical-align:top;
+width:100px;
+}
+
+.membership-info-table>tbody>tr {
+height:25px;
+}
+
+#divMembership input[type="submit"] {
+margin-right:10px;
+width:55px;
+}
+
+/* Ticketing CSS */
+#divTicketing {
+width:600px;
+margin:0 auto;
+position:relative;
+}
+
+.ticketing-info-table {
+margin-left:24px;
+margin-top:10px;
+}
+
+.ticketing-info-table td:first-child {
+width:100px;
+}
+
+#divTicketing input[type="submit"] {
+margin-right:10px;
+width:55px;
+}
+
+#divTicketing .auto-generated,.auto-generated {
+margin:-2px 0 10px;
+}
+
+#divTicketing>span {
+font:bold 9pt arial;
+letter-spacing:1px;
+color:#555;
+}
+
+/* Timepicker CSS */
+.timepicker-item input {
+border:none!important;
+color:#666;
+font:normal 11px tahoma!important;
+}
+
+.clear-date {
+font:normal 9px arial;
+color:#777;
+text-decoration:none;
+}
+
+.plane1 {
+float:right;
+clear:left;
+margin-left:14px;
+width:350px;
+height:194px;
+border-radius:10px;
+opacity:0.7;
+}
+
+.adjust-cancel-mark {
+margin-top:-11px;
+}
+
+.inline-block {
+display:inline-block;
+}
+
+.age-limit {
+font:normal 7pt arial;
+display:inline-block;
+color:#888;
+letter-spacing:1px;
+margin:3px 0 0 10px;
+position:absolute;
+}
+
+.highlight {
+background:black!important;
+padding:2px 5px!important;
+letter-spacing:3px!important;
+border-radius:5px!important;
+color:white!important;
+font:bold 8pt arial!important;
+}
+
+.booking-fare {
+font:normal 8pt tahoma;
+letter-spacing:1px;
+background:#EEE;
+border-radius:5px;
+padding:0 10px 5px;
+}
+
+.booking-fare span {
+padding-left:6px;
+width:300px;
+padding-right:2px;
+color:#555;
+}
+
+.booking-fare h4 {
+padding:0 0 2px;
+margin:0;
+font:bold 9pt arial;
+color:#27486b;
+letter-spacing:1px;
+background:#DDD;
+border-radius:0 0 5px 5px;
+padding:2px 8px;
+margin-bottom:4px;
+}
+
+.booking-fare tr {
+height:15px;
+}
+
+.booking-fare tr:first-child td:last-child {
+text-align:left!important;
+}
+
+.booking-fare tr td:last-child {
+text-align:right;
+}
+
+.booking-fare tr#total {
+font-weight:bold;
+}
+
+.your-booking-code {
+float:left;
+display:inline;
+position:absolute;
+top:2px;
+right:0;
+}

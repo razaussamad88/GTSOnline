@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="88468ac9-6d87-4e18-9542-427c01d391b1" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost/GTSOnline/DataService.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="DataService1.disco" MetadataType="Disco" ID="11c4ae2d-ea95-4bfd-9fef-08519563b783" SourceId="1" SourceUrl="http://localhost/GTSOnline/DataService.svc?disco" />
+    <MetadataFile FileName="DataService2.wsdl" MetadataType="Wsdl" ID="a4b27abc-ad0c-4ae2-b825-29f31e772db3" SourceId="1" SourceUrl="http://localhost/GTSOnline/DataService.svc?wsdl=wsdl0" />
+    <MetadataFile FileName="DataService6.xsd" MetadataType="Schema" ID="1964fee0-e44f-45b3-ab42-68b25e7e4b3b" SourceId="1" SourceUrl="http://localhost/GTSOnline/DataService.svc?xsd=xsd3" />
+    <MetadataFile FileName="DataService21.wsdl" MetadataType="Wsdl" ID="24283ced-131e-4ab5-91f2-c77919933821" SourceId="1" SourceUrl="http://localhost/GTSOnline/DataService.svc?wsdl" />
+    <MetadataFile FileName="DataService61.xsd" MetadataType="Schema" ID="f63e9f49-1003-4c6d-a5f3-7395c49e03f8" SourceId="1" SourceUrl="http://localhost/GTSOnline/DataService.svc?xsd=xsd2" />
+    <MetadataFile FileName="DataService62.xsd" MetadataType="Schema" ID="9178ec29-514a-4a37-b241-af6fe00f9252" SourceId="1" SourceUrl="http://localhost/GTSOnline/DataService.svc?xsd=xsd4" />
+    <MetadataFile FileName="DataService63.xsd" MetadataType="Schema" ID="a80be6ec-327a-42f7-958f-d0416c9bd780" SourceId="1" SourceUrl="http://localhost/GTSOnline/DataService.svc?xsd=xsd5" />
+    <MetadataFile FileName="DataService64.xsd" MetadataType="Schema" ID="095052be-5ae8-4d3d-91cd-a0d8f24ed355" SourceId="1" SourceUrl="http://localhost/GTSOnline/DataService.svc?xsd=xsd1" />
+    <MetadataFile FileName="DataService65.xsd" MetadataType="Schema" ID="a16d6c5a-9278-4d41-b2e1-74e627a149cb" SourceId="1" SourceUrl="http://localhost/GTSOnline/DataService.svc?xsd=xsd0" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>
