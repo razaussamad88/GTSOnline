@@ -1178,3 +1178,135 @@ log4net: XmlHierarchyConfigurator: Adding appender named [RollingLogFileAppender
 log4net: XmlHierarchyConfigurator: Hierarchy Threshold []
 log4net: Hierarchy: Shutdown called on Hierarchy [log4net-default-repository]
 log4net: Hierarchy: Shutdown called on Hierarchy [log4net-default-repository]
+log4net: log4net assembly [log4net, Version=1.2.10.0, Culture=neutral, PublicKeyToken=1b44e1d426115821]. Loaded from [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\Temporary ASP.NET Files\vs\b3d40474\fa33f26a\assembly\dl3\2f26c392\002c035a_d353c601\log4net.dll]. (.NET Runtime [4.0.30319.42000] on Microsoft Windows NT 10.0.26300.0)
+log4net: DefaultRepositorySelector: defaultRepositoryType [log4net.Repository.Hierarchy.Hierarchy]
+log4net: DefaultRepositorySelector: Creating repository for assembly [GTSOnline, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]
+log4net: DefaultRepositorySelector: Assembly [GTSOnline, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null] Loaded From [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\Temporary ASP.NET Files\vs\b3d40474\fa33f26a\assembly\dl3\bc46cd8e\1f388dd9_cd8fdd01\GTSOnline.dll]
+log4net: DefaultRepositorySelector: Assembly [GTSOnline, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null] does not have a RepositoryAttribute specified.
+log4net: DefaultRepositorySelector: Assembly [GTSOnline, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null] using repository [log4net-default-repository] and repository type [log4net.Repository.Hierarchy.Hierarchy]
+log4net: DefaultRepositorySelector: Creating repository [log4net-default-repository] using type [log4net.Repository.Hierarchy.Hierarchy]
+log4net: XmlConfigurator: configuring repository [log4net-default-repository] using file [E:\my_github_repos\GTSOnline\Code\GTSOnline\Web.config] watching for file updates
+log4net: XmlConfigurator: configuring repository [log4net-default-repository] using file [E:\my_github_repos\GTSOnline\Code\GTSOnline\Web.config]
+log4net: XmlConfigurator: configuring repository [log4net-default-repository] using stream
+log4net: XmlConfigurator: loading XML configuration
+log4net: XmlConfigurator: Configuring Repository [log4net-default-repository]
+log4net: XmlHierarchyConfigurator: Configuration update mode [Merge].
+log4net: XmlHierarchyConfigurator: Logger [root] Level string is [DEBUG].
+log4net: XmlHierarchyConfigurator: Logger [root] level set to [name="DEBUG",value=30000].
+log4net: XmlHierarchyConfigurator: Loading Appender [RollingLogFileAppender] type: [log4net.Appender.RollingFileAppender]
+log4net: XmlHierarchyConfigurator: Setting Property [File] to String value [TestLog.txt]
+log4net: XmlHierarchyConfigurator: Setting Property [AppendToFile] to Boolean value [True]
+log4net: XmlHierarchyConfigurator: Setting Property [RollingStyle] to RollingMode value [Size]
+log4net: XmlHierarchyConfigurator: Setting Property [MaxSizeRollBackups] to Int32 value [10]
+log4net: XmlHierarchyConfigurator: Setting Property [MaximumFileSize] to String value [10MB]
+log4net: XmlHierarchyConfigurator: Setting Property [StaticLogFileName] to Boolean value [True]
+log4net: PatternParser: Converter [message] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [newline] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: XmlHierarchyConfigurator: Setting Property [ConversionPattern] to String value [%-5p %d %5rms %-22.22c{1} %-18.18M - %m%n]
+log4net: PatternParser: Converter [p] Option [] Format [min=5,max=2147483647,leftAlign=True]
+log4net: PatternParser: Converter [literal] Option [ ] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [d] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [literal] Option [ ] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [r] Option [] Format [min=5,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [literal] Option [ms ] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [c] Option [1] Format [min=22,max=22,leftAlign=True]
+log4net: PatternParser: Converter [literal] Option [ ] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [M] Option [] Format [min=18,max=18,leftAlign=True]
+log4net: PatternParser: Converter [literal] Option [ - ] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [m] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [n] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: XmlHierarchyConfigurator: Setting Property [Layout] to object [log4net.Layout.PatternLayout]
+log4net: RollingFileAppender: Searched for existing files in [E:\my_github_repos\GTSOnline\Code\GTSOnline]
+log4net: RollingFileAppender: curSizeRollBackups starts at [0]
+log4net: FileAppender: Opening file for writing [E:\my_github_repos\GTSOnline\Code\GTSOnline\TestLog.txt] append [True]
+log4net: XmlHierarchyConfigurator: Created Appender [RollingLogFileAppender]
+log4net: XmlHierarchyConfigurator: Adding appender named [RollingLogFileAppender] to logger [root].
+log4net: XmlHierarchyConfigurator: Hierarchy Threshold []
+log4net: log4net assembly [log4net, Version=1.2.10.0, Culture=neutral, PublicKeyToken=1b44e1d426115821]. Loaded from [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\Temporary ASP.NET Files\vs\b3d40474\fa33f26a\assembly\dl3\2f26c392\002c035a_d353c601\log4net.dll]. (.NET Runtime [4.0.30319.42000] on Microsoft Windows NT 10.0.26300.0)
+log4net: DefaultRepositorySelector: defaultRepositoryType [log4net.Repository.Hierarchy.Hierarchy]
+log4net: DefaultRepositorySelector: Creating repository for assembly [GTSOnline, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]
+log4net: DefaultRepositorySelector: Assembly [GTSOnline, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null] Loaded From [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\Temporary ASP.NET Files\vs\b3d40474\fa33f26a\assembly\dl3\bc46cd8e\1f388dd9_cd8fdd01\GTSOnline.dll]
+log4net: DefaultRepositorySelector: Assembly [GTSOnline, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null] does not have a RepositoryAttribute specified.
+log4net: DefaultRepositorySelector: Assembly [GTSOnline, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null] using repository [log4net-default-repository] and repository type [log4net.Repository.Hierarchy.Hierarchy]
+log4net: DefaultRepositorySelector: Creating repository [log4net-default-repository] using type [log4net.Repository.Hierarchy.Hierarchy]
+log4net: XmlConfigurator: configuring repository [log4net-default-repository] using file [E:\my_github_repos\GTSOnline\Code\GTSOnline\Web.config] watching for file updates
+log4net: XmlConfigurator: configuring repository [log4net-default-repository] using file [E:\my_github_repos\GTSOnline\Code\GTSOnline\Web.config]
+log4net: XmlConfigurator: configuring repository [log4net-default-repository] using stream
+log4net: XmlConfigurator: loading XML configuration
+log4net: XmlConfigurator: Configuring Repository [log4net-default-repository]
+log4net: XmlHierarchyConfigurator: Configuration update mode [Merge].
+log4net: XmlHierarchyConfigurator: Logger [root] Level string is [DEBUG].
+log4net: XmlHierarchyConfigurator: Logger [root] level set to [name="DEBUG",value=30000].
+log4net: XmlHierarchyConfigurator: Loading Appender [RollingLogFileAppender] type: [log4net.Appender.RollingFileAppender]
+log4net: XmlHierarchyConfigurator: Setting Property [File] to String value [TestLog.log]
+log4net: XmlHierarchyConfigurator: Setting Property [AppendToFile] to Boolean value [True]
+log4net: XmlHierarchyConfigurator: Setting Property [RollingStyle] to RollingMode value [Size]
+log4net: XmlHierarchyConfigurator: Setting Property [MaxSizeRollBackups] to Int32 value [10]
+log4net: XmlHierarchyConfigurator: Setting Property [MaximumFileSize] to String value [10MB]
+log4net: XmlHierarchyConfigurator: Setting Property [StaticLogFileName] to Boolean value [True]
+log4net: PatternParser: Converter [message] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [newline] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: XmlHierarchyConfigurator: Setting Property [ConversionPattern] to String value [%-5p %d %5rms %-22.22c{1} %-18.18M - %m%n]
+log4net: PatternParser: Converter [p] Option [] Format [min=5,max=2147483647,leftAlign=True]
+log4net: PatternParser: Converter [literal] Option [ ] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [d] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [literal] Option [ ] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [r] Option [] Format [min=5,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [literal] Option [ms ] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [c] Option [1] Format [min=22,max=22,leftAlign=True]
+log4net: PatternParser: Converter [literal] Option [ ] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [M] Option [] Format [min=18,max=18,leftAlign=True]
+log4net: PatternParser: Converter [literal] Option [ - ] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [m] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [n] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: XmlHierarchyConfigurator: Setting Property [Layout] to object [log4net.Layout.PatternLayout]
+log4net: RollingFileAppender: Searched for existing files in [E:\my_github_repos\GTSOnline\Code\GTSOnline]
+log4net: RollingFileAppender: curSizeRollBackups starts at [0]
+log4net: FileAppender: Opening file for writing [E:\my_github_repos\GTSOnline\Code\GTSOnline\TestLog.log] append [True]
+log4net: XmlHierarchyConfigurator: Created Appender [RollingLogFileAppender]
+log4net: XmlHierarchyConfigurator: Adding appender named [RollingLogFileAppender] to logger [root].
+log4net: XmlHierarchyConfigurator: Hierarchy Threshold []
+log4net: log4net assembly [log4net, Version=1.2.10.0, Culture=neutral, PublicKeyToken=1b44e1d426115821]. Loaded from [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\Temporary ASP.NET Files\vs\b3d40474\fa33f26a\assembly\dl3\2f26c392\002c035a_d353c601\log4net.dll]. (.NET Runtime [4.0.30319.42000] on Microsoft Windows NT 10.0.26300.0)
+log4net: DefaultRepositorySelector: defaultRepositoryType [log4net.Repository.Hierarchy.Hierarchy]
+log4net: DefaultRepositorySelector: Creating repository for assembly [GTSOnline, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]
+log4net: DefaultRepositorySelector: Assembly [GTSOnline, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null] Loaded From [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\Temporary ASP.NET Files\vs\b3d40474\fa33f26a\assembly\dl3\bc46cd8e\1f388dd9_cd8fdd01\GTSOnline.dll]
+log4net: DefaultRepositorySelector: Assembly [GTSOnline, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null] does not have a RepositoryAttribute specified.
+log4net: DefaultRepositorySelector: Assembly [GTSOnline, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null] using repository [log4net-default-repository] and repository type [log4net.Repository.Hierarchy.Hierarchy]
+log4net: DefaultRepositorySelector: Creating repository [log4net-default-repository] using type [log4net.Repository.Hierarchy.Hierarchy]
+log4net: XmlConfigurator: configuring repository [log4net-default-repository] using file [E:\my_github_repos\GTSOnline\Code\GTSOnline\Web.config] watching for file updates
+log4net: XmlConfigurator: configuring repository [log4net-default-repository] using file [E:\my_github_repos\GTSOnline\Code\GTSOnline\Web.config]
+log4net: XmlConfigurator: configuring repository [log4net-default-repository] using stream
+log4net: XmlConfigurator: loading XML configuration
+log4net: XmlConfigurator: Configuring Repository [log4net-default-repository]
+log4net: XmlHierarchyConfigurator: Configuration update mode [Merge].
+log4net: XmlHierarchyConfigurator: Logger [root] Level string is [DEBUG].
+log4net: XmlHierarchyConfigurator: Logger [root] level set to [name="DEBUG",value=30000].
+log4net: XmlHierarchyConfigurator: Loading Appender [RollingLogFileAppender] type: [log4net.Appender.RollingFileAppender]
+log4net: XmlHierarchyConfigurator: Setting Property [File] to String value [TestLog.log]
+log4net: XmlHierarchyConfigurator: Setting Property [AppendToFile] to Boolean value [True]
+log4net: XmlHierarchyConfigurator: Setting Property [RollingStyle] to RollingMode value [Size]
+log4net: XmlHierarchyConfigurator: Setting Property [MaxSizeRollBackups] to Int32 value [10]
+log4net: XmlHierarchyConfigurator: Setting Property [MaximumFileSize] to String value [10MB]
+log4net: XmlHierarchyConfigurator: Setting Property [StaticLogFileName] to Boolean value [True]
+log4net: PatternParser: Converter [message] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [newline] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: XmlHierarchyConfigurator: Setting Property [ConversionPattern] to String value [%-5p %d %5rms %-22.22c{1} %-18.18M - %m%n]
+log4net: PatternParser: Converter [p] Option [] Format [min=5,max=2147483647,leftAlign=True]
+log4net: PatternParser: Converter [literal] Option [ ] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [d] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [literal] Option [ ] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [r] Option [] Format [min=5,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [literal] Option [ms ] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [c] Option [1] Format [min=22,max=22,leftAlign=True]
+log4net: PatternParser: Converter [literal] Option [ ] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [M] Option [] Format [min=18,max=18,leftAlign=True]
+log4net: PatternParser: Converter [literal] Option [ - ] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [m] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: PatternParser: Converter [n] Option [] Format [min=-1,max=2147483647,leftAlign=False]
+log4net: XmlHierarchyConfigurator: Setting Property [Layout] to object [log4net.Layout.PatternLayout]
+log4net: RollingFileAppender: Searched for existing files in [E:\my_github_repos\GTSOnline\Code\GTSOnline]
+log4net: RollingFileAppender: curSizeRollBackups starts at [0]
+log4net: FileAppender: Opening file for writing [E:\my_github_repos\GTSOnline\Code\GTSOnline\TestLog.log] append [True]
+log4net: XmlHierarchyConfigurator: Created Appender [RollingLogFileAppender]
+log4net: XmlHierarchyConfigurator: Adding appender named [RollingLogFileAppender] to logger [root].
+log4net: XmlHierarchyConfigurator: Hierarchy Threshold []
